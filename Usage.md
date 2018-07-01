@@ -23,7 +23,7 @@ The video consists of different trials:
 - Vergence on a deformable surface
 - Vergence in peripersonal space
 
-[The robot head shown is from the iCub robot][12]
+The robot head used in these video is from the head of [iCub][12]
 
 [1]: https://github.com/stino78/vergence-control/wiki/Home/
 [2]: https://github.com/stino78/vergence-control/wiki/Install
