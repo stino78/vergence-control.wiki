@@ -6,7 +6,6 @@
 * **[<u>Vergence control</u>][4]**
 * **[<u>Control evaluation</u>][5]**
 
-[[download_button]]
 
 **Install**
 
@@ -65,4 +64,4 @@ Stay tuned, sooner or later we will port the code into an EGG.
 [13]: https://github.com/stino78/vergence-control/wiki/Usage/
 [14]: https://github.com/stino78/vergence-control/wiki/Code%20explanation/
 
-[[download_button]]
+
