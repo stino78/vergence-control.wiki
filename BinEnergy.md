@@ -20,7 +20,7 @@ The sensitivity to binocular disparity of different orientations across the imag
 
 
 
-![](https://sourceforge.net/p/robotics-vergence-control/wiki/Usage/attachment/POPULATION.png)
+![](https://sourceforge.net/p/robotics-vergence-control/wiki/BinEnergy/attachment/population.png)
 
 
 
