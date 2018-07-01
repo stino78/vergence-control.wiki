@@ -15,7 +15,7 @@
 The image used in this demo is taken from the [**GENUA PESTO Database**](https://sourceforge.net/projects/genua-pesto-usage-code/), which is a database of stereoscopic natural images rendered mimicking the posture of human eyes. 
 
 [**Here you can find a demo video of the Vergence Control working on a real robot head**](https://www.youtube.com/watch?v=viO-SMzpHxo&t=4s) 
-[[img src=iCubVideo.png  alt=iCubVideo]]
+![](https://sourceforge.net/p/robotics-vergence-control/wiki/Usage/attachment/iCubVideo.png)
 
 The video consists of different trials:
 - *Vergence on a planar surface
