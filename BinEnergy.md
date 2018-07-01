@@ -13,6 +13,7 @@ The released [<u>Vergence Control</u>][10] relies on a biologically-inspired arc
 ![](https://sourceforge.net/p/robotics-vergence-control/wiki/Usage/attachment/BinEnModel.png)
 
 
+
 The response of each disparity detectors is built as by the squared response of a quadrature pair of Gabor filters. The filter design specifications can be found [<u> in this paper</u>][15]
 
 The sensitivity to binocular disparity of different orientations across the image plane and of different magnitude is obtained designing a population of disparity detectors. Such population is designed with filters distributed acorss 8 orientations and 7 phase differences.
