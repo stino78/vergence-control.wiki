@@ -1,10 +1,10 @@
-######- [<u>Overview and credits</u>][1]
-######- [<u>How to install</u>][2]
-######- [<u>Demo video</u>][13]
-######- [<u>Code explanation</u>][14]
-######- [<u>Binocular energy model</u>][3]
-######- [<u>Vergence control</u>][4]
-######- [<u>Control evaluation</u>][5]
+**[<u>Overview and credits</u>][1]**
+**[<u>How to install</u>][2]**
+**[<u>Demo video</u>][13]**
+**[<u>Code explanation</u>][14]**
+**[<u>Binocular energy model</u>][3]**
+**[<u>Vergence control</u>][4]**
+**[<u>Control evaluation</u>][5]**
 
 [[download_button]]
 
@@ -26,7 +26,7 @@ The original theoretical approach, implemented in simulation, is described in th
 [*Gibaldi, A., Chessa, M., Canessa, A., Sabatini, S. P., & Solari, F. (2010). A cortical model for binocular vergence control without explicit calculation of disparity. Neurocomputing, 73(7-9), 1065-1073.*][9]
 
 
-##Licence
+Licence
 
 
 		   		 
