@@ -8,7 +8,7 @@
 
 [[download_button]]
 
-**Install
+*Install*
 
 Dependencies
 * OpenCV >= 3.3.1
@@ -20,6 +20,7 @@ The [<u>Vergence Control</u>][10] is developed as a class in C/C++, that uses im
 While in principle it is able to work in any OS that supports Open CV and any compiler, it has been tested with the following configurations:
 1. Windows 10, Visual Studio 2012, Open CV 3.3.1
 2. Windows 7, Visual Studio 2010, Open CV 3.1.0
+3.
 
 ###Import the class into a Visual Studio project
 In order to have the  [<u>Vergence Control</u>][10] working in your project, you need the following.
