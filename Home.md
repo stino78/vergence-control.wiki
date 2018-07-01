@@ -11,7 +11,7 @@
 
 _Credits_
 
-The implemented software Toolkit for Matlab communication is released by the authors **for research purposes only**. If you want to acknowledge use of this software when you publish your research, do not thank us, but please us. 
+The implemented software is released by the authors **for research purposes only**. If you want to acknowledge use of this software when you publish your research, do not thank us, but please us. 
 
 The last version of the Vergcence Control is described in this paper:
 [*Gibaldi, A., Vanegas, M., Canessa, A., & Sabatini, S. P. (2017). A portable bio-inspired architecture for efficient robotic vergence control. International Journal of Computer Vision, 121(2), 281-302.*][6]
