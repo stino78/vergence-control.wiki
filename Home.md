@@ -32,7 +32,7 @@ Licence
 		   		 
 								
  							   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%		    
-A Portable Bio-Inspired Architecture for		  		   		  
+%%%%%%%%%%%%%%%%%%%A Portable Bio-Inspired Architecture for		  		   		  
 Efficient Robotic Vergence ControlCopyright (c) Sep. 2017						 						    					
 All rights reserved.						 				       		   		   					
 							
