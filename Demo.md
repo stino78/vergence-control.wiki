@@ -38,4 +38,4 @@ The robot head used in these video is from the head of [iCub][12]
 [11]: https://opencv.org/releases.html
 [12]: http://www.icub.org/
 [13]: https://github.com/stino78/vergence-control/wiki/Demo/
-[14]: https://github.com/stino78/vergence-control/wiki/Code%20explanation/
+[14]: https://github.com/stino78/vergence-control/wiki/Explanation/
