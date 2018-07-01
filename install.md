@@ -8,11 +8,14 @@
 
 [[download_button]]
 
-*****Install*****
+**Install**
 
-Dependencies
+*Dependencies*
 * OpenCV >= 3.3.1
 * CMake
+
+*Work with iCub*
+We are developing the project to be used with YARP within the iCub Simulator, or with the real  [<u>iCub</u>][12], so stay tuned!
 
 ##C/C++
 The [<u>Vergence Control</u>][10] is developed as a class in C/C++, that uses image processing functions of [<u>Open CV 3.3.1</u>][11].
@@ -20,15 +23,15 @@ The [<u>Vergence Control</u>][10] is developed as a class in C/C++, that uses im
 While in principle it is able to work in any OS that supports Open CV and any compiler, it has been tested with the following configurations:
 1. Windows 10, Visual Studio 2012, Open CV 3.3.1
 2. Windows 7, Visual Studio 2010, Open CV 3.1.0
-3.
 
-###Import the class into a Visual Studio project
+
+*Import the class into a Visual Studio project*
 In order to have the  [<u>Vergence Control</u>][10] working in your project, you need the following.
 
-*Pre-requisites*
+**Pre-requisites**
 Build or install [<u>Open CV 3.3.1</u>][11]. Any compatible version will be OK.
 
-*Project configuration*
+**Project configuration**
 1. Create the environment variable OPENCV_DIR, containing the installation directory of Open CV
 2. Copy vergCLASS.h and vergCLASS.cpp, and main.cpp in the folder of your project
 3. Add them  in Header FIles and Source Files, respectively, in the Visual Studio console
@@ -37,15 +40,13 @@ Build or install [<u>Open CV 3.3.1</u>][11]. Any compatible version will be OK.
      - Linker ->  Additional Library Directories  ->  $(OPENCV_DIR)\..\..\lib  
 5. Compile the main and run the demo.
 
-###Include the LIB into your project
+*Include the LIB into your project*
 We are developing the DLL and LIB of the  [<u>Vergence Control</u>][10] , for easy use, stay tuned!
 
-###Work with iCub
-We are developing the project to be used with YARP within the iCub Simulator, or with the real  [<u>iCub</u>][12], so stay tuned!
 
-##Python
+*Python*
 Your robot works in Python?
-Stay tuned, we are working on porting the code into an EGG.
+Stay tuned, sooner or later we will port the code into an EGG.
 
 
 
