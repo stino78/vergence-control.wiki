@@ -67,7 +67,7 @@ Licence
 
 
 
-[1]: https://sourceforge.net/p/robotics-vergence-control/wiki/Home/
+[1]: https://github.com/stino78/vergence-control/wiki/Home/
 [2]: https://sourceforge.net/p/robotics-vergence-control/wiki/Install/
 [3]: https://sourceforge.net/p/robotics-vergence-control/wiki/BinEnergy/
 [4]: https://sourceforge.net/p/robotics-vergence-control/wiki/VergenceControl/
