@@ -20,19 +20,20 @@ where *r<sub>c</sub><sup>ij</sup>* is the complex cell response at the orientati
 
 The*w<sup>ij</sup>* are the weights derived to obtain a vergence response sensitive to the horizontal component of binocular disparity, and insensitive to its vertical component, and are obtained minimizing the following functional:
 
-[[img src=minimization_eq.png alt=minimization_eq]]
+![](https://sourceforge.net/p/robotics-vergence-control/wiki/VergenceControl/attachment/minimization_eq.png)
 
 
-## Energy Normalization
+*Energy Normalization*
+
 A desired feature for a real-word system for vergence control concerns the capability of coping with changeable and unpredictable illumination conditions. The illuminationmay not be diffuse but coming from a single and bright source, thus providing dark shades and bright areas in the environment, the light source may move or change of intensity, the object itself may move and tilt with respect to the light source, thus drastically modifying the illumination. Moreover, significant differences might be present between the left and right images, due to imprecision of the two optics or different sensitivity of the sensors, which eventually affect binocular energy approaches. The robustness of the control against these issues has been obtained by implementing a normalization stage.
 
 The response of each complex cell is then normalized by the response of the whole population, by:
 
-[[img src=energy_normaliz_eq.png alt=energy_normaliz_eq]]
+![](https://sourceforge.net/p/robotics-vergence-control/wiki/VergenceControl/attachment/energy_normaliz_eq.png)
 
 where the normalization term is computed as:
 
-[[img src=energy_bin_eq.png alt=energy_bin_eq]]
+![](https://sourceforge.net/p/robotics-vergence-control/wiki/VergenceControl/attachment/energy_bin_eq.png)
 
 
 
