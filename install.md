@@ -8,7 +8,7 @@
 
 [[download_button]]
 
-#Install
+**Install
 
 Dependencies
 * OpenCV >= 3.3.1
