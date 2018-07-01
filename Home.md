@@ -1,9 +1,15 @@
 **[<u>Overview and credits</u>][1]**
+
 **[<u>How to install</u>][2]**
+
 **[<u>Demo video</u>][13]**
+
 **[<u>Code explanation</u>][14]**
+
 **[<u>Binocular energy model</u>][3]**
+
 **[<u>Vergence control</u>][4]**
+
 **[<u>Control evaluation</u>][5]**
 
 [[download_button]]
