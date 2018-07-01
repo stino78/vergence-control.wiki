@@ -54,8 +54,7 @@ Licence
                      authors. The authors make no representations about the suitability of
                      this software for any purpose. It is provided "as is" without express
                      or implied warranty.
-                      							   
-                      							                        %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%	
+                      							               							                     %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%	
                       							   
                      This software serves for the control of binocular coordination of
                      eye movements on a robotic stereo head
@@ -63,7 +62,7 @@ Licence
                      Kindly report any suggestions or corrections to:
                      agostino.gibaldi@gmail.com
                       							   
-                      							                        %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%	
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%	
 
 
 
