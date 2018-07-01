@@ -8,7 +8,7 @@
 
 
 [**Here you can find a demo video of the Vergence Control working on a stereo pair**](https://www.youtube.com/watch?v=k6yDMyht184). 
-[[img src=anaglyph.png  alt=anaglyph]]
+![(https://sourceforge.net/p/robotics-vergence-control/wiki/Usage/attachment/anaglyph.png)]
 - *DEMO 1 *shows the Vergence Control elaborating a 540 x 960 pixel image, 20 times in a for loop, and shows the computational time and the achieved FPS.
 -* DEMO 2* elaborates a stereo image shown in anaglyph mode. The mouse is used to select the desired fixation point in the image, and the algorithm computes the required control to correctly verge at fixation. Vergence eye movements are simulated warping the stereo image, and the correct vergence is reached when the left and right images become equal at  fixation, i.e. when the anaglyph turns int gray scale.
 
