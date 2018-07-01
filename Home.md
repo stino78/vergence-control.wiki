@@ -31,10 +31,11 @@ Licence
 
 		   		 
 								
- 							   %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%		    
+ 							                                                                  
+                     %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%		    
                      A Portable Bio-Inspired Architecture for		  		   		  
-Efficient Robotic Vergence ControlCopyright (c) Sep. 2017						 						    					
-All rights reserved.						 				       		   		   					
+                     Efficient Robotic Vergence ControlCopyright (c) Sep. 2017						 						    					
+                     All rights reserved.						 				       		   		   					
 							
 Authors: Agostino Gibaldi, Mauricio Vanegas,
          Andrea Canessa,  Silvio P. Sabatini	                                                   		   		
