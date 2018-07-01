@@ -68,7 +68,7 @@ Licence
 
 
 [1]: https://github.com/stino78/vergence-control/wiki/Home/
-[2]: https://github.com/stino78/vergence-control/wiki/install
+[2]: https://github.com/stino78/vergence-control/wiki/Install
 [3]: https://github.com/stino78/vergence-control/wiki/BinEnergy/
 [4]: https://github.com/stino78/vergence-control/wiki/VergenceControl/
 [5]: https://github.com/stino78/vergence-control/wiki/Evaluation/
