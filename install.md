@@ -59,7 +59,7 @@ Stay tuned, sooner or later we will port the code into an EGG.
 [7]: http://ieeexplore.ieee.org/abstract/document/6290812
 [8]: http://ieeexplore.ieee.org/abstract/document/6100861
 [9]: https://www.sciencedirect.com/science/article/pii/S0925231210000160
-[10]: https://sourceforge.net/projects/robotics-vergence-control/files/
+[10]: https://github.com/stino78/vergence-control/
 [11]: https://opencv.org/releases.html
 [12]: http://www.icub.org/
 [13]: https://github.com/stino78/vergence-control/wiki/Usage/
