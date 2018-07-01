@@ -6,10 +6,9 @@
 * **[<u>Vergence control</u>][4]**
 * **[<u>Control evaluation</u>][5]**
 
-[[download_button]]
 
-#Overview and Credits
-##Credits
+**Overview and Credits**
+_Credits_
 
 The implemented software Toolkit for Matlab communication is released by the authors **for research purposes only**. If you want to acknowledge use of this software when you publish your research, do not thank us, but please us. 
 
