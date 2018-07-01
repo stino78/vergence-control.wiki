@@ -79,16 +79,16 @@ At each iteration of the Vergence Control you have to read both the left and the
     POPULATION.setCenter(Point2d cntr)
     
 #### The provided demo
-#####* Use the .exe file*
+* Use the .exe file*
 From the command windows navigate to the folder containing the compiled project. To compute the vergence ontrol on a single image pair, use the following command:
 
     :::cpp
     VergenceControl.exe image_left.format image_right.format
 
-#####* test_single_image()*  (see [video][13])
+* test_single_image()*  (see [video][13])
 This demo loads a stereo pair of size 540 x 960 pixels and computes the Vergence Control 20 times in a for loop. At the end it shows the computation time and the achieved FPS
 
-#####* test_mouse_scale()*  (see [video][13])
+* test_mouse_scale()*  (see [video][13])
 This demo loads a stereo pair of size 540 x 960 pixels and rescales them to a smalle size. The images are shown as a single anaglyph image. Saccadic eye movements to a target are simulated allowing the user to click with the mouse on a image location. The Vergence Control is then computed at target location, and vergence movements are simulated warping the left and right image according to the vergence control. 
 Exemplifying, if the Vergence Control provides a convergence movement, the left image is shifted towards right, while the right image is shifted toward left, of a quantity proportional to the Vergence Control.
 The effectiveness of the Vergence Control can be directly evaluated because, is the algorithm is able to provide the correct Vergence Control, the binocular disparity at target location is nullified, and the anaglyph image at target turns to gray scale.
