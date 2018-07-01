@@ -79,7 +79,7 @@ Licence
 [10]: https://github.com/stino78/vergence-control/
 [11]: https://opencv.org/releases.html
 [12]: http://www.icub.org/
-[13]: https://github.com/stino78/vergence-control/wiki/Usage/
+[13]: https://github.com/stino78/vergence-control/wiki/Demo/
 [14]: https://github.com/stino78/vergence-control/wiki/Code%20explanation/
 
 [[download_button]]
