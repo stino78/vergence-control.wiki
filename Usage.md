@@ -18,10 +18,10 @@ The image used in this demo is taken from the [**GENUA PESTO Database**](https:/
 ![](https://sourceforge.net/p/robotics-vergence-control/wiki/Usage/attachment/iCubVideo.png)
 
 The video consists of different trials:
-- *Vergence on a planar surface
+- Vergence on a planar surface
 - Vergence on a 3D complex surface
 - Vergence on a deformable surface
-- Vergence in peripersonal space*
+- Vergence in peripersonal space
 
 [The robot head shown is from the iCub robot][12]
 
