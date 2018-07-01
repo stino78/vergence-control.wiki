@@ -7,7 +7,7 @@
 * **[<u>Control evaluation</u>][5]**
 
 
-*Vergence Control*
+**Vergence Control**
 
 The distributed representation of binocular disparity information can thus be exploited to derive an effective control of horizontal and vertical vergence movement using a local weighting of the complex cell responses. Since the meaningful information for vergence comes from the perifoveal part of the image only, we used the response from a spatial neighborhood around the fixation point. A good approzimation of the effectiva rea for vergence control in humans is a spatial neighborhood &Omega; defined by a Gaussian profile with a standard deviation of 1.5 degrees of visual field.
 
@@ -23,7 +23,7 @@ The*w<sup>ij</sup>* are the weights derived to obtain a vergence response sensit
 ![](https://sourceforge.net/p/robotics-vergence-control/wiki/VergenceControl/attachment/minimization_eq.png)
 
 
-*Energy Normalization*
+**Energy Normalization**
 
 A desired feature for a real-word system for vergence control concerns the capability of coping with changeable and unpredictable illumination conditions. The illuminationmay not be diffuse but coming from a single and bright source, thus providing dark shades and bright areas in the environment, the light source may move or change of intensity, the object itself may move and tilt with respect to the light source, thus drastically modifying the illumination. Moreover, significant differences might be present between the left and right images, due to imprecision of the two optics or different sensitivity of the sensors, which eventually affect binocular energy approaches. The robustness of the control against these issues has been obtained by implementing a normalization stage.
 
