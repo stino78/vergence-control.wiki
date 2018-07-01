@@ -7,14 +7,14 @@
 * **[<u>Control evaluation</u>][5]**
 
 
-#Vergence Control
+*Vergence Control*
 
 The distributed representation of binocular disparity information can thus be exploited to derive an effective control of horizontal and vertical vergence movement using a local weighting of the complex cell responses. Since the meaningful information for vergence comes from the perifoveal part of the image only, we used the response from a spatial neighborhood around the fixation point. A good approzimation of the effectiva rea for vergence control in humans is a spatial neighborhood &Omega; defined by a Gaussian profile with a standard deviation of 1.5 degrees of visual field.
 
 The Vergence Control can thus be combuted by:
 
-![](https://sourceforge.net/p/robotics-vergence-control/wiki/BinEnergy/attachment/vergence_eq.png)
-
+![](https://sourceforge.net/p/robotics-vergence-control/wiki/VergenceControl/attachment/energy_bin_eq.png)
+    
 
 where *r<sub>c</sub><sup>ij</sup>* is the complex cell response at the orientation *i* and phase difference *j*.
 
